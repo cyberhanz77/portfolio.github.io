@@ -4,7 +4,6 @@ Personal portfolio of Kong Yi Hanz, a dual-degree Computer Science (Cyber Securi
 student at APU and De Montfort University. Looking for a penetration testing or
 SOC internship in Malaysia.
 
-**Live site:** https://cyberhanz77.github.io/portfolio.github.io/
 
 ## Features
 
